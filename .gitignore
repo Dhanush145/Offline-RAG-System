@@ -1,0 +1,130 @@
+
+# ==========================================
+# OFFLINE RAG SYSTEM - GITIGNORE
+# ==========================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- Virtual Environments ----------
+venv/
+.venv/
+env/
+ENV/
+
+# ---------- Environment Variables / Secrets ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# ---------- FastAPI / Backend ----------
+instance/
+*.log
+logs/
+uploads/
+temp/
+tmp/
+
+# ---------- Uploaded Documents ----------
+*.pdf
+*.docx
+*.doc
+*.txt
+!README.txt
+!LICENSE.txt
+
+# ---------- AI Models ----------
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.model
+*.ggml
+*.gguf.part
+
+# ---------- Embeddings / Vector Database ----------
+faiss_index/
+vector_store/
+chroma_db/
+lancedb/
+*.index
+*.faiss
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# ---------- Sentence Transformers / Hugging Face ----------
+.cache/
+cache/
+huggingface_cache/
+transformers_cache/
+
+# ---------- Next.js / Node.js ----------
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ---------- Frontend Environment ----------
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ---------- Windows ----------
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------- Testing ----------
+.coverage.*
+.tox/
+.nox/
+coverage.xml
+test-results/
+playwright-report/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Docker ----------
+.docker/
+
+# ---------- OS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
