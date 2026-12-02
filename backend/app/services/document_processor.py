@@ -1,5 +1,5 @@
 
-import fitz
+import pymupdf
 from docx import Document
 from pathlib import Path
 
@@ -12,7 +12,7 @@ def extract_pdf(file_path: str) -> list[dict]:
 
     pages = []
 
-    pdf = fitz.open(file_path)
+    pdf = pymupdf.open(file_path)
 
     try:
         for page_number, page in enumerate(pdf, start=1):
