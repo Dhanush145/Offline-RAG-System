@@ -12,7 +12,7 @@ class EmbeddingService:
 
         self.model = SentenceTransformer(self.model_name)
 
-        self.embedding_dimension = self.model.get_sentence_embedding_dimension()
+        self.embedding_dimension = self.model.get_embedding_dimension()
 
         print("MiniLM loaded successfully!")
         print("Embedding dimension:", self.embedding_dimension)
