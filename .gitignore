@@ -49,7 +49,7 @@ tmp/
 *.txt
 !README.txt
 !LICENSE.txt
-
+!requirements.txt
 # ---------- AI Models ----------
 models/
 *.gguf

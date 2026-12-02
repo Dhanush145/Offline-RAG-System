@@ -1,6 +1,8 @@
 
 from fastapi import FastAPI
 
+from app.routes.upload import router as upload_router
+
 app = FastAPI(
     title="Offline RAG System",
     description="Privacy-first local document intelligence platform",
@@ -21,3 +23,7 @@ def health_check():
     return {
         "status": "healthy"
     }
+
+
+# Register document upload routes
+app.include_router(upload_router)
