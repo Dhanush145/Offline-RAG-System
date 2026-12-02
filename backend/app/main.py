@@ -3,6 +3,7 @@ from fastapi import FastAPI
 
 from app.routes.upload import router as upload_router
 from app.routes.search import router as search_router
+from app.routes.ask import router as ask_router
 
 app = FastAPI(
     title="Offline RAG System",
@@ -30,3 +31,5 @@ def health_check():
 app.include_router(upload_router)
 #search router
 app.include_router(search_router)
+#question router
+app.include_router(ask_router)
