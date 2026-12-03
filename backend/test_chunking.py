@@ -27,6 +27,15 @@ def main():
         print("Characters:", len(chunk["text"]))
         print("Text:", chunk["text"][:150])
 
+    print("\n========== RAW EXTRACTED TEXT ==========\n")
+    
+    for page in pages:
+        print(f"\nPAGE: {page['page']}")
+        print(repr(page["text"][:3000]))
 
+    
 if __name__ == "__main__":
     main()
+
+
+
